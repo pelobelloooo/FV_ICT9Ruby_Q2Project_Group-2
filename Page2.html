@@ -9,83 +9,171 @@
 </head>
  <style>
 
-    nav{
-        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-        font-size: 20px;
-        border-bottom: 5px solid #1C6586;
+    html {
+      scroll-behavior: smooth;
     }
-
- </style>
+    body {
+      background-color: #f4f4f4;
+      font-family: Arial, Helvetica, sans-serif;
+      padding-top: 120px; /* Prevents fixed navbar from covering the Programs section */
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    nav {
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      font-size: 20px;
+      border-bottom: 5px solid #1C6586;
+    }
+    .navbar-brand img {
+      height: 75px;
+      width: auto;
+    }
+    .programs {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 20px;
+      text-align: center;
+    }
+    .programs h2 {
+      color: #173b70;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+    .course-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+    }
+    .course {
+      background: white;
+      border-radius: 10px;
+      padding: 16px;
+      width: 320px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+    .course img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+    .course p {
+      font-weight: bold;
+      color: #173b70;
+      margin: 0;
+      font-size: 18px;
+    }
+    footer {
+      border-top: 5px solid #1C6586;
+    }
+  </style>
+</head>
 <body>
 
-    <nav class="navbar fixed-top navbar-expand-lg navbar-white bg-white">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">
-        <img src="https://files.orangeapps.ph/disk001/School_Files/1/school-65/school_profile/1789004299-2727.png" alt="Logo" style="height: 120px; width:120px">
-    </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#NavBar">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="NavBar">
-      <ul class="navbar-nav me-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="Page5.html">About Us</a></li> 
-        <li class="nav-item"><a class="nav-link" href="Page2.html">Courses</a></li>
-        <li class="nav-item"><a class="nav-link" href="Page3.html">Enrollment</a></li>
-        <li class="nav-item dropdown">
+  <nav class="navbar fixed-top navbar-expand-lg navbar-light bg-white">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="https://files.orangeapps.ph/disk001/School_Files/1/school-65/school_profile/1789004299-2727.png" alt="OBMC Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#NavBar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="NavBar">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Page5.html">About Us</a></li> 
+          <li class="nav-item"><a class="nav-link active" href="Page2.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="Page3.html">Enrollment</a></li>
+          <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Campuses</a>
             <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="https://obmontessori.edu.ph/greenhills60th">Greenhills</a></li>
-                <li><a class="dropdown-item" href="https://obmontessori.edu.ph/angeles60th">Angeles</a></li>
-                <li><a class="dropdown-item" href="https://obmontessori.edu.ph/fairview60th">Fairview</a></li>
-                <li><a class="dropdown-item" href="https://obmontessori.edu.ph/staana60th">Sta. Ana</a></li>
-                <li><a class="dropdown-item" href="https://obmontessori.edu.ph/laspinas60th">Las Piñas</a></li>
+              <li><a class="dropdown-item" href="https://obmontessori.edu.ph/greenhills60th">Greenhills</a></li>
+              <li><a class="dropdown-item" href="https://obmontessori.edu.ph/angeles60th">Angeles</a></li>
+              <li><a class="dropdown-item" href="https://obmontessori.edu.ph/fairview60th">Fairview</a></li>
+              <li><a class="dropdown-item" href="https://obmontessori.edu.ph/staana60th">Sta. Ana</a></li>
+              <li><a class="dropdown-item" href="https://obmontessori.edu.ph/laspinas60th">Las Piñas</a></li>
             </ul>
-        </li>
-           <li class="nav-item"><a class="nav-link" href="Page4.html">Contact Us</a></li>
-      </ul>
-      <form class="d-flex">
-        <button style=" width: 200px; height: 50px; font-size: 20px; text-align: center; background-color: #1C6586; color: white;" class="btn btn-warning rounded-pill" type="button" id="Portal">My Portal</button>
-      </form>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="Page4.html">Contact Us</a></li>
+        </ul>
+        <form class="d-flex">
+          <button style="width: 200px; height: 50px; font-size: 20px; background-color: #1C6586; color: white; border: none;" class="btn rounded-pill" type="button" id="Portal">My Portal</button>
+        </form>
+      </div>
     </div>
-  </div>
-</nav>
-</div>
-  
-<section class=“programs”>
+  </nav>
+
+  <section class="programs">
     <h2>Programs</h2>
 
-    <div class=“course-container”>
+    <div class="course-container">
+      <div class="course">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8Z6GcY9CxhpnbDAakWdSnMhacu-EFBLYczZyF0fiL2w&s" alt="Casa">
+        <p>Casa (Age 3-5)</p>
+      </div>
 
-        <div class=“course”>
-            <img src=“https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8Z6GcY9CxhpnbDAakWdSnMhacu-EFBLYczZyF0fiL2w&s” alt=“Casa”>
-            <p>Casa (Age 3-5)</p>
-        </div>
+      <div class="course">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtRLavVTSg7lc-MvFMhclgweSRpIiKhSGUlZEK0b4v7A&s" alt="Primary Grade School">
+        <p>Primary Grade School (Age 6-8)</p>
+      </div>
 
-        <div class=“course”>
-            <img src=“https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtRLavVTSg7lc-MvFMhclgweSRpIiKhSGUlZEK0b4v7A&s” alt=“Primary Grade School”>
-            <p>Primary Grade School (Age 6-8)</p>
-        </div>
-        <div class=“course”>
-            <img src=“https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqEkF1_ZD1lEGI-AQapKHyOJTx6f2w0dz32uXRTdYpoA&s” alt=“Intermediate Grade School”>
-            <p>Intermediate Grade School (Age 9-12)</p>
-        </div>
+      <div class="course">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqEkF1_ZD1lEGI-AQapKHyOJTx6f2w0dz32uXRTdYpoA&s" alt="Intermediate Grade School">
+        <p>Intermediate Grade School (Age 9-12)</p>
+      </div>
 
-        <div class=“course”>
-            <img src=“https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9MZ_CWBCmD8wXG7BKGn_evBBvqvI9jV26MtcUJ20rtA&s=10” alt=“Junior High School”>
-            <p>Junior High School (Age 13-16)</p>
-        </div>
+      <div class="course">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9MZ_CWBCmD8wXG7BKGn_evBBvqvI9jV26MtcUJ20rtA&s=10" alt="Junior High School">
+        <p>Junior High School (Age 13-16)</p>
+      </div>
 
-        <div class=“course”>
-            <img src=“https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7GW610GKSR_5u5PwiMPpuqXkx3AqnP1FZQxtC72MJbg&s=10” alt=“Senior High School”>
-            <p>Senior High School (Age 17-18)</p>
-        </div>
-
+      <div class="course">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7GW610GKSR_5u5PwiMPpuqXkx3AqnP1FZQxtC72MJbg&s=10" alt="Senior High School">
+        <p>Senior High School (Age 17-18)</p>
+      </div>
     </div>
-</section>
+  </section>
 
-<section class=“programs”>
-    <h2>Programs</h2>
-  
-    </body>
+  <footer class="bg-body-tertiary mt-auto pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h5 class="mb-3">O.B. MONTESSORI CENTER</h5>
+          <ul class="list-unstyled small text-body-secondary">
+            <li class="mb-2"><i class="bi bi-telephone me-2"></i><a class="link-secondary text-decoration-none" href="tel:+63287229720">+63 2 8722 9720 to 26</a></li>
+            <li class="mb-2"><i class="bi bi-envelope me-2"></i><a class="link-secondary text-decoration-none" href="mailto:info@obmontessori.edu.ph">info@obmontessori.edu.ph</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="text-uppercase small fw-bold mb-3">LOCATION</h6>
+          <div class="row">
+            <div class="col-6">
+              <ul class="list-unstyled small">
+                <li class="mb-2"><a class="link-secondary text-decoration-none" href="https://obmontessori.edu.ph/angeles60th">Angeles City, Pampanga</a></li>
+                <li class="mb-2"><a class="link-secondary text-decoration-none" href="https://obmontessori.edu.ph/fairview60th">Fairview, Quezon City</a></li>
+                <li class="mb-2"><a class="link-secondary text-decoration-none" href="https://obmontessori.edu.ph/greenhills60th">Greenhills, San Juan City</a></li>
+              </ul>
+            </div>
+            <div class="col-6">
+              <ul class="list-unstyled small">
+                <li class="mb-2"><a class="link-secondary text-decoration-none" href="https://obmontessori.edu.ph/laspinas60th">B.F. Homes, Las Piñas City</a></li>
+                <li class="mb-2"><a class="link-secondary text-decoration-none" href="https://obmontessori.edu.ph/staana60th">Sta. Ana, Manila City</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="text-uppercase small fw-bold mb-3">Contact Us</h6>
+          <p class="small text-body-secondary">Have any inquiries? - we reply within one business day.</p>
+          <a href="Page4.html" class="btn btn-outline-primary btn-sm"><i class="bi bi-chat-dots me-1"></i>Send a message</a>
+        </div>
+      </div>
+      <div class="border-top pt-3 mt-4 small text-body-secondary">© 2026 O.B. Montessori Center. All Rights Reserved.</div>
+    </div>
+  </footer>
+<br><br><br>
+</body>
 </html>
